@@ -1,3 +1,6 @@
 # US_Visa_Approval-end-to-end
 
-this is read me file
+# to setup environment
+python -m venv visa
+
+pip install -r requirements.txt
